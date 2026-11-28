@@ -98,6 +98,15 @@
       "tags": ["gear"]
     },
     {
+      "guid": "com.remarrow.g4hoodie",
+      "name": "G4 Hoodie",
+      "author": "RemArrow",
+      "description": "A new kit-station shirt: a Crye G4 with the sleeves cut off above the elbow over a black hoodie. Every G4 colour and camo works; the hoodie stays black. A 394 MB download.",
+      "repo": "RemArrow/geronimo-g4-hoodie",
+      "asset": "G4Hoodie-*.zip",
+      "tags": ["gear"]
+    },
+    {
       "guid": "com.remarrow.handposer",
       "name": "Hand Poser",
       "author": "RemArrow",
