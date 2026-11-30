@@ -83,7 +83,7 @@
       "guid": "com.remarrow.customcamo",
       "name": "Custom Camo",
       "author": "RemArrow",
-      "description": "Three more camos (Custom Camo, CADPAT, Desert Tigerstripe) at the end of the colour menu of every kit item that takes camo.",
+      "description": "Eleven more camos (Custom Camo, CADPAT, CADPAT AR, CADPAT MT, Desert Tigerstripe, Chocolate Chip, DCCU, DCP MT, ERDL, Tropentarn, Bariolage CE) at the end of the colour menu of every kit item that takes camo.",
       "repo": "RemArrow/geronimo-custom-camo",
       "asset": "CustomCamo-*.zip",
       "tags": ["gear"]
