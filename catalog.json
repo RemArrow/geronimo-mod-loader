@@ -125,6 +125,15 @@
       "tags": ["gear"]
     },
     {
+      "guid": "com.remarrow.crye-shorts",
+      "name": "Crye Shorts",
+      "author": "RemArrow",
+      "description": "The Crye G3 and G4 combat pants cut off above the knee, as two new kit station pants.",
+      "repo": "RemArrow/geronimo-crye-shorts",
+      "asset": "CryeShorts-*.zip",
+      "tags": ["gear"]
+    },
+    {
       "guid": "com.remarrow.pvp",
       "name": "PvP",
       "author": "RemArrow",
