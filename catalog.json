@@ -116,6 +116,15 @@
       "tags": ["tool"]
     },
     {
+      "guid": "com.remarrow.holster",
+      "name": "Holster Position",
+      "author": "RemArrow",
+      "description": "Moves your pistol holster round your waist: 2 o'clock by default, and you can set any position in its config.",
+      "repo": "RemArrow/geronimo-holster",
+      "asset": "HolsterPosition-*.zip",
+      "tags": ["gear"]
+    },
+    {
       "guid": "com.remarrow.pvp",
       "name": "PvP",
       "author": "RemArrow",
