@@ -134,6 +134,15 @@
       "tags": ["gear"]
     },
     {
+      "guid": "com.remarrow.femboy-outfits",
+      "name": "Femboy Outfits",
+      "author": "RemArrow",
+      "description": "Gym shorts and pleated skirt (with thigh highs or fishnets), crop top and gothic choker, as new kit station items.",
+      "repo": "RemArrow/geronimo-femboy-outfits",
+      "asset": "FemboyOutfits-*.zip",
+      "tags": ["gear"]
+    },
+    {
       "guid": "com.remarrow.pvp",
       "name": "PvP",
       "author": "RemArrow",
