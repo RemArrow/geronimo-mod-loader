@@ -92,7 +92,7 @@
       "guid": "com.remarrow.patches",
       "name": "Custom Patches",
       "author": "RemArrow",
-      "description": "Three new patches at the end of the kit station's patch menu: LarpTac, Rogue and Stripes, on helmets, caps and plate carriers.",
+      "description": "Four new patches at the end of the kit station's patch menu: LarpTac, Rogue, Stripes and Bi Pride, on helmets, caps and plate carriers.",
       "repo": "RemArrow/geronimo-custom-patches",
       "asset": "Patches-*.zip",
       "tags": ["gear"]
