@@ -143,6 +143,24 @@
       "tags": ["gear"]
     },
     {
+      "guid": "com.remarrow.chimera",
+      "name": "Chimera NVG",
+      "author": "RemArrow",
+      "description": "Quad-tube night vision in the Night Vision gear: grip a side pod and swing it up or down on its own, and only that eye gets night vision. Early release.",
+      "repo": "RemArrow/chimera-nvg",
+      "asset": "Chimera-*.zip",
+      "tags": ["gear"]
+    },
+    {
+      "guid": "com.remarrow.locomotion",
+      "name": "Locomotion",
+      "author": "RemArrow",
+      "description": "Walk on the stick, click to jog, and swing your arms to sprint, instead of the click jumping straight to a tactical sprint. Speeds are in its config.",
+      "repo": "RemArrow/geronimo-locomotion",
+      "asset": "Locomotion-*.zip",
+      "tags": ["gameplay"]
+    },
+    {
       "guid": "com.remarrow.pvp",
       "name": "PvP",
       "author": "RemArrow",
