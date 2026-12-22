@@ -10,9 +10,7 @@
       "repo": "RemArrow/noveske-chainsaw",
       "asset": "NoveskeChainsaw-*.zip",
       "credits": "Model and textures by 3DMA - 3D Military Assets, used under license",
-      "tags": [
-        "weapon"
-      ]
+      "tags": ["weapon"]
     },
     {
       "guid": "com.remarrow.malfunctions",
@@ -21,9 +19,7 @@
       "description": "Every gun jams as often as its real counterpart: duds, failures to feed, stovepipes and double feeds, each cleared by hand. The P320 is not drop safe.",
       "repo": "RemArrow/geronimo-malfunctions",
       "asset": "Malfunctions-*.zip",
-      "tags": [
-        "gameplay"
-      ]
+      "tags": ["gameplay"]
     },
     {
       "guid": "com.remarrow.mp7mag40",
@@ -33,9 +29,7 @@
       "repo": "RemArrow/geronimo-mp7-40rnd-mag",
       "asset": "MP7Mag40-*.zip",
       "credits": "Magazine model by Alpooo (CGTrader, Royalty Free License)",
-      "tags": [
-        "weapon"
-      ]
+      "tags": ["weapon"]
     },
     {
       "guid": "com.remarrow.fpvdrone",
@@ -45,10 +39,7 @@
       "repo": "RemArrow/geronimo-fpv-drone",
       "asset": "FPVDrone-*.zip",
       "credits": "Models and textures by 3DMA - 3D Military Assets, used under license",
-      "tags": [
-        "gear",
-        "gameplay"
-      ]
+      "tags": ["gear", "gameplay"]
     },
     {
       "guid": "com.remarrow.saiga12",
@@ -58,9 +49,7 @@
       "repo": "RemArrow/geronimo-saiga-12k",
       "asset": "Saiga12-*.zip",
       "credits": "Model and textures from Escape from Tarkov by Battlestate Games, redistributed with permission",
-      "tags": [
-        "weapon"
-      ]
+      "tags": ["weapon"]
     },
     {
       "guid": "com.remarrow.uar15",
@@ -70,9 +59,7 @@
       "repo": "RemArrow/geronimo-uar15",
       "asset": "UAR15-*.zip",
       "credits": "Model and textures from the BONELAB Cold Weapon Pack by Bonewar, redistributed with permission",
-      "tags": [
-        "weapon"
-      ]
+      "tags": ["weapon"]
     },
     {
       "guid": "com.remarrow.gunsmith",
@@ -81,10 +68,7 @@
       "description": "Every attachment in the gun station changes how the gun handles: weight and balance, recoil, suppressor loudness, muzzle velocity, accuracy and scope glint.",
       "repo": "RemArrow/geronimo-gunsmith",
       "asset": "Gunsmith-*.zip",
-      "tags": [
-        "weapon",
-        "gameplay"
-      ]
+      "tags": ["weapon", "gameplay"]
     },
     {
       "guid": "com.remarrow.ecoti",
@@ -93,9 +77,7 @@
       "description": "GPNVG-18 and PVS-31 with an ECOTI thermal clip-on in every phosphor, and a panoramic fusion goggle with an ATAK-style HUD: compass, team markers, waypoints.",
       "repo": "RemArrow/geronimo-ecoti",
       "asset": "ECOTI-*.zip",
-      "tags": [
-        "gear"
-      ]
+      "tags": ["gear"]
     },
     {
       "guid": "com.remarrow.customcamo",
@@ -104,9 +86,7 @@
       "description": "Eleven more camos (Custom Camo, CADPAT, CADPAT AR, CADPAT MT, Desert Tigerstripe, Chocolate Chip, DCCU, DCP MT, ERDL, Tropentarn, Bariolage CE) at the end of the colour menu of every kit item that takes camo.",
       "repo": "RemArrow/geronimo-custom-camo",
       "asset": "CustomCamo-*.zip",
-      "tags": [
-        "gear"
-      ]
+      "tags": ["gear"]
     },
     {
       "guid": "com.remarrow.patches",
@@ -115,9 +95,7 @@
       "description": "Four new patches at the end of the kit station's patch menu: LarpTac, Rogue, Stripes and Bi Pride, on helmets, caps and plate carriers.",
       "repo": "RemArrow/geronimo-custom-patches",
       "asset": "Patches-*.zip",
-      "tags": [
-        "gear"
-      ]
+      "tags": ["gear"]
     },
     {
       "guid": "com.remarrow.g4hoodie",
@@ -126,9 +104,7 @@
       "description": "A new kit-station shirt: a Crye G4 with the sleeves cut off above the elbow over a black hoodie. Every G4 colour and camo works; the hoodie stays black. A 376 MB download.",
       "repo": "RemArrow/geronimo-g4-hoodie",
       "asset": "G4Hoodie-*.zip",
-      "tags": [
-        "gear"
-      ]
+      "tags": ["gear"]
     },
     {
       "guid": "com.remarrow.bandhoodies",
@@ -137,9 +113,7 @@
       "description": "Seven new kit-station shirts: a plain black hoodie and Staind, Seether, Black Sabbath, Pantera, Alice in Chains and Chevelle hoodies (the Pantera and Chevelle ones are zip-ups). Works alongside the G4 Hoodie. A 421 MB download.",
       "repo": "RemArrow/geronimo-band-hoodies",
       "asset": "BandHoodies-*.zip",
-      "tags": [
-        "gear"
-      ]
+      "tags": ["gear"]
     },
     {
       "guid": "com.remarrow.handposer",
@@ -148,9 +122,7 @@
       "description": "Make your own magazine hand poses: a web page (127.0.0.1:8765) sets where the hand sits and how every finger bends, live, while you hold the magazine.",
       "repo": "RemArrow/geronimo-hand-poser",
       "asset": "HandPoser-*.zip",
-      "tags": [
-        "tool"
-      ]
+      "tags": ["tool"]
     },
     {
       "guid": "com.remarrow.holster",
@@ -159,9 +131,7 @@
       "description": "Moves your pistol holster round your waist: 2 o'clock by default, and you can set any position in its config.",
       "repo": "RemArrow/geronimo-holster",
       "asset": "HolsterPosition-*.zip",
-      "tags": [
-        "gear"
-      ]
+      "tags": ["gear"]
     },
     {
       "guid": "com.remarrow.crye-shorts",
@@ -170,9 +140,7 @@
       "description": "The Crye G3 and G4 combat pants cut off above the knee, as two new kit station pants.",
       "repo": "RemArrow/geronimo-crye-shorts",
       "asset": "CryeShorts-*.zip",
-      "tags": [
-        "gear"
-      ]
+      "tags": ["gear"]
     },
     {
       "guid": "com.remarrow.femboy-outfits",
@@ -181,9 +149,7 @@
       "description": "Gym shorts and pleated skirt (with thigh highs or fishnets), crop top and gothic choker, as new kit station items.",
       "repo": "RemArrow/geronimo-femboy-outfits",
       "asset": "FemboyOutfits-*.zip",
-      "tags": [
-        "gear"
-      ]
+      "tags": ["gear"]
     },
     {
       "guid": "com.remarrow.chimera",
@@ -192,9 +158,7 @@
       "description": "Quad-tube night vision in the Night Vision gear: grip a side pod and swing it up or down on its own, and only that eye gets night vision. Early release.",
       "repo": "RemArrow/chimera-nvg",
       "asset": "Chimera-*.zip",
-      "tags": [
-        "gear"
-      ]
+      "tags": ["gear"]
     },
     {
       "guid": "com.remarrow.locomotion",
@@ -203,9 +167,7 @@
       "description": "Walk on the stick, click to jog, and swing your arms to sprint, instead of the click jumping straight to a tactical sprint. Speeds are in its config.",
       "repo": "RemArrow/geronimo-locomotion",
       "asset": "Locomotion-*.zip",
-      "tags": [
-        "gameplay"
-      ]
+      "tags": ["gameplay"]
     },
     {
       "guid": "com.remarrow.pvp",
@@ -214,10 +176,7 @@
       "description": "Blue vs Red team deathmatch on the game's own missions: every mission gets a PvP mode with no AI, respawns at your base, rounds and grenades hurt players, and a wrist scoreboard. Only the host needs it.",
       "repo": "RemArrow/geronimo-pvp",
       "asset": "PvP-*.zip",
-      "tags": [
-        "gameplay",
-        "multiplayer"
-      ]
+      "tags": ["gameplay", "multiplayer"]
     },
     {
       "guid": "com.remarrow.custommaps",
@@ -226,9 +185,7 @@
       "description": "Puts custom maps in the mission menu with a Free Roam mode. Maps are separate downloads: Myrne is in this list.",
       "repo": "RemArrow/geronimo-custom-maps",
       "asset": "CustomMaps-*.zip",
-      "tags": [
-        "maps"
-      ]
+      "tags": ["maps"]
     },
     {
       "guid": "com.remarrow.map.myrne",
@@ -241,9 +198,7 @@
       "sha256": "9D9CD1CE45DF8ACCFF7DD1CF077717F0A411BE7DBF6FBE05F717B14CD4820F3B",
       "requires": "com.remarrow.custommaps",
       "credits": "Map by SpectrumB, shared with permission",
-      "tags": [
-        "maps"
-      ]
+      "tags": ["maps"]
     },
     {
       "guid": "com.remarrow.solgw",
@@ -253,9 +208,7 @@
       "repo": "RemArrow/geronimo-solgw",
       "asset": "SOLGW-*.zip",
       "credits": "Buffer tube from OPERATOR, used with permission from Vector",
-      "tags": [
-        "weapon"
-      ]
+      "tags": ["weapon"]
     }
   ]
 }
