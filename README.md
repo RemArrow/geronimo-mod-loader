@@ -1,3 +1,6 @@
+# Discord Server 
+https://discord.gg/u28fJcfEkf
+
 # Geronimo Mod Loader (GML)
 
 A native mod loader for **Geronimo** (Dark Matter Studios, Unreal Engine 5.7), **structured like
