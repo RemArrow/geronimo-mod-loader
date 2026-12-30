@@ -22,6 +22,9 @@
     <DebugType>embedded</DebugType>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(GmlDesignPreview)' == 'true'">
+    <DefineConstants>$(DefineConstants);GML_DESIGN_PREVIEW</DefineConstants>
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="System.IO.Compression" />
     <Reference Include="System.IO.Compression.FileSystem" />

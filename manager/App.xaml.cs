@@ -7,6 +7,12 @@ namespace GMLManager
 {
     public partial class App : Application
     {
+#if GML_DESIGN_PREVIEW
+        public static bool ManagerUpdatesSupported => false;
+#else
+        public static bool ManagerUpdatesSupported => true;
+#endif
+
         public static string Version
         {
             get

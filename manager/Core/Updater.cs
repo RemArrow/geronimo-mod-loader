@@ -161,6 +161,7 @@ namespace GMLManager.Core
         // starts it. Returns true when the caller should exit.
         public static async Task<bool> UpdateSelf(Release r, IProgress<double> progress)
         {
+            if (!App.ManagerUpdatesSupported) return false;
             var asset = r?.FindAsset(Catalog.ManagerAsset);
             if (asset == null || Versions.Compare(r.Version, App.Version) <= 0) return false;
             var exe = ExePath;

@@ -63,7 +63,12 @@ namespace GMLManager
                 if (found != null) { _s.GameDir = found; _s.Save(); }
             }
             AutoUpdate.IsChecked = _s.AutoUpdate;
-            UpdateSelf.IsChecked = _s.UpdateSelf;
+            UpdateSelf.IsChecked = App.ManagerUpdatesSupported && _s.UpdateSelf;
+            if (!App.ManagerUpdatesSupported)
+            {
+                UpdateSelf.IsEnabled = false;
+                UpdateSelf.Content = "Manager updates are paused in this design preview";
+            }
             Prereleases.IsChecked = _s.Prereleases;
             CloseOnPlay.IsChecked = _s.CloseOnPlay;
             CatalogUrlBox.Text = _s.CatalogUrl;
@@ -176,7 +181,7 @@ namespace GMLManager
         bool LoaderHasUpdate() => _loader.Installed && _loaderRelease != null && _loader.Version != null &&
                                   Versions.Compare(_loaderRelease.Version, _loader.Version) > 0;
 
-        bool SelfHasUpdate() => _loaderRelease?.FindAsset(Catalog.ManagerAsset) != null && Versions.Compare(_loaderRelease.Version, App.Version) > 0;
+        bool SelfHasUpdate() => App.ManagerUpdatesSupported && _loaderRelease?.FindAsset(Catalog.ManagerAsset) != null && Versions.Compare(_loaderRelease.Version, App.Version) > 0;
 
         void RefreshBanner()
         {
@@ -210,7 +215,7 @@ namespace GMLManager
         void RefreshPlay()
         {
             PlayButton.IsEnabled = HasGame && !_gameRunning;
-            PlayText.Text = _gameRunning ? "RUNNING" : "▶  PLAY";
+            PlayText.Text = _gameRunning ? "Running" : "▶  Play";
         }
 
         // ================================================================== online
@@ -740,7 +745,7 @@ namespace GMLManager
         {
             if (_loadingUi) return;
             _s.AutoUpdate = AutoUpdate.IsChecked == true;
-            _s.UpdateSelf = UpdateSelf.IsChecked == true;
+            if (App.ManagerUpdatesSupported) _s.UpdateSelf = UpdateSelf.IsChecked == true;
             bool pre = _s.Prereleases;
             _s.Prereleases = Prereleases.IsChecked == true;
             _s.CloseOnPlay = CloseOnPlay.IsChecked == true;
